@@ -1,6 +1,9 @@
 # 设计模式
 ## 创建型设计模式
-### 单例模式
+### [单例模式](https://github.com/DuanBinbin/DesignPatterns/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F%EF%BC%88Singleton%EF%BC%89)
 ### 工厂模式
+* 简单工厂模式
+* [工厂方法模式](https://github.com/DuanBinbin/DesignPatterns/wiki/%E5%B7%A5%E5%8E%82%E6%96%B9%E6%B3%95%E6%A8%A1%E5%BC%8F(Factory-Method))
+* 抽象工厂模式
 ### 建造者模式
-### 原型模式
+### [原型模式](https://github.com/DuanBinbin/DesignPatterns/wiki/%E5%8E%9F%E5%9E%8B%E6%A8%A1%E5%BC%8F(Prototype))
