@@ -4,6 +4,8 @@ Define an interface for creating an object,but let subclasses decide which class
 
 定义一个用于创建对象的接口，让子类决定实例化哪一个类。工厂方法使一个类的实例化延迟到期子类中。
 
+![img](https://images2015.cnblogs.com/blog/974944/201703/974944-20170312003029186-294137481.png) 
+
 # Participants
 
 The classes and objects participating in this pattern are:
