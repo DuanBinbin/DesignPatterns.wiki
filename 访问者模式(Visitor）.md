@@ -4,6 +4,10 @@ Represent an operation to be performed on the elements of an object structure. V
 
 封装一些作用于某种数据结构中的各元素的操作，它可以在不改变数据结构的前提下定义作用于这些元素的新的操作。
 
+> 访问者模式是一种将算法与对象分离的软件设计模式。
+>
+>
+
 ![访问者模式结构图](https://images2015.cnblogs.com/blog/974944/201703/974944-20170312004327107-685725577.png) 
 
 # Participants
