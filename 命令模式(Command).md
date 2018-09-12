@@ -115,3 +115,6 @@ namespace CommandStructure
 ## Defect
 
 ## Applicable Situations
+
+* 命令模式很适合实现诸撤销、重做、回放，时间倒流之类的功能
+* 基于命令模式实现录像与回放等功能，也就是执行并解析一系列预录制的序列化后的各玩家操作的有序命令集合
